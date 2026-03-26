@@ -25,4 +25,4 @@ A simple state system handles:
 
 ## Run
 ```bash
-python3 motor_control.py
+python3 motor_sensor.py
